@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Путешествия по России — Демо-сайт</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#" class="logo">TravelRus</a>
+            <nav class="nav">
+                <a href="#routes" class="nav__link">Маршруты</a>
+                <a href="#about" class="nav__link">О проекте</a>
+                <a href="#contact" class="nav__link">Заявка</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Откройте для себя новые горизонты</h1>
+                <p>Подборка авторских маршрутов по самым живописным уголкам страны.</p>
+                <a href="#routes" class="btn btn--primary" id="heroBtn">Смотреть маршруты</a>
+            </div>
+        </section>
+
+        <section id="routes" class="routes container">
+            <h2>Популярные направления</h2>
+            <div class="cards">
+                <article class="card">
+                    <img src="./images/altai.svg" alt="Горы Алтая" class="card__img">
+                    <div class="card__body">
+                        <h3>Горный Алтай</h3>
+                        <p>Чистейшие горные реки, перевалы и бескрайние долины.</p>
+                        <button class="btn btn--outline details-btn" data-place="Горный Алтай">Подробнее</button>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="./images/baikal.svg" alt="Озеро Байкал" class="card__img">
+                    <div class="card__body">
+                        <h3>Озеро Байкал</h3>
+                        <p>Самое глубокое озеро планеты и уникальная сибирская природа.</p>
+                        <button class="btn btn--outline details-btn" data-place="Озеро Байкал">Подробнее</button>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="./images/karelia.svg" alt="Леса и озёра Карелии" class="card__img">
+                    <div class="card__body">
+                        <h3>Карелия</h3>
+                        <p>Край тысячи озёр, мраморных каньонов и северных лесов.</p>
+                        <button class="btn btn--outline details-btn" data-place="Карелия">Подробнее</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2>Почему выбирают нас</h2>
+                <p>Мы создаём удобные маршруты для самостоятельных путешественников и помогаем отслеживать статистику интересов с помощью современных инструментов веб-аналитики.</p>
+            </div>
+        </section>
+
+        <section id="contact" class="contact container">
+            <h2>Подобрать тур</h2>
+            <form id="tourForm" class="form">
+                <input type="text" id="userName" placeholder="Ваше имя" required>
+                <input type="email" id="userEmail" placeholder="Ваш Email" required>
+                <button type="submit" class="btn btn--primary">Отправить заявку</button>
+            </form>
+            <p id="formMessage" class="form-message"></p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 TravelRus. Учебный проект для тестирования веб-аналитики.</p>
+        </div>
+    </footer>
+
+    <!-- Модальное окно -->
+    <div id="modal" class="modal hidden">
+        <div class="modal__content">
+            <button id="closeModal" class="modal__close">&times;</button>
+            <h3 id="modalTitle">Направление</h3>
+            <p id="modalText">Подробное описание маршрута появится здесь.</p>
+            <button id="bookModalBtn" class="btn btn--primary">Хочу поехать</button>
+        </div>
+    </div>
+
+</body>
+</html>
